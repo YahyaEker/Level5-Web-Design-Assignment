@@ -1,0 +1,16 @@
+{
+  "name": "level5-web-app",
+  "version": "1.0.0",
+  "description": "Level 5 IT assignment - Node.js, Express, vanilla JavaScript",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["express", "vanilla-js", "assignment"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

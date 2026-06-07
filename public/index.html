@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level 5 Web Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header: navbar is built dynamically by app.js -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Level 5 App</h1>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <!-- Navigation links injected by JavaScript -->
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+      <h2>Welcome</h2>
+      <p>
+        This is a lightweight full-stack web application built with Node.js,
+        Express, and vanilla JavaScript for a Level 5 IT assignment.
+      </p>
+      <p>
+        Features include dynamic navigation, theme switching, form validation,
+        and server-side authentication against a local JSON data layer.
+      </p>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="section">
+      <h2>Register</h2>
+      <form id="register-form" class="form" novalidate>
+        <div class="form-group">
+          <label for="reg-name">Name</label>
+          <input type="text" id="reg-name" name="name" autocomplete="given-name">
+          <span class="error-msg" id="reg-name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-surname">Surname</label>
+          <input type="text" id="reg-surname" name="surname" autocomplete="family-name">
+          <span class="error-msg" id="reg-surname-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-username">Username</label>
+          <input type="text" id="reg-username" name="username" autocomplete="username">
+          <span class="error-msg" id="reg-username-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-email">Email</label>
+          <input type="email" id="reg-email" name="email" autocomplete="email">
+          <span class="error-msg" id="reg-email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-password">Password</label>
+          <input type="password" id="reg-password" name="password" autocomplete="new-password">
+          <span class="error-msg" id="reg-password-error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Register</button>
+        <p id="register-status" class="status-msg" role="status"></p>
+      </form>
+    </section>
+
+    <!-- Login Section -->
+    <section id="login" class="section">
+      <h2>Login</h2>
+      <form id="login-form" class="form" novalidate>
+        <div class="form-group">
+          <label for="login-username">Username</label>
+          <input type="text" id="login-username" name="username" autocomplete="username">
+          <span class="error-msg" id="login-username-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" name="password" autocomplete="current-password">
+          <span class="error-msg" id="login-password-error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Log In</button>
+        <p id="login-status" class="status-msg" role="status"></p>
+      </form>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        This project demonstrates a simple client-server architecture where
+        <code>data.json</code> acts as a local data layer, Express provides API
+        routes, and vanilla JavaScript handles DOM manipulation, validation,
+        and dynamic styling via CSS custom properties.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Level 5 IT Assignment</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

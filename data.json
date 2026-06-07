@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@example.com",
+      "password": "admin123"
+    },
+    {
+      "id": 2,
+      "username": "jdoe",
+      "email": "john.doe@example.com",
+      "password": "password1"
+    },
+    {
+      "id": 3,
+      "username": "Yunus",
+      "email": "deneme123@gmail.com",
+      "password": "eker9931",
+      "name": "sago",
+      "surname": "kafkef"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "link": "#home"
+    },
+    {
+      "label": "Register",
+      "link": "#register"
+    },
+    {
+      "label": "Login",
+      "link": "#login"
+    },
+    {
+      "label": "About",
+      "link": "#about"
+    }
+  ],
+  "theme": {
+    "primary": "#2563eb",
+    "secondary": "#7c3aed",
+    "background": "#f8fafc",
+    "text": "#1e293b",
+    "surface": "#ffffff",
+    "error": "#dc2626",
+    "success": "#16a34a"
+  }
+}
